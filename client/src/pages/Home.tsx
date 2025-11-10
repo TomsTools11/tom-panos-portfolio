@@ -6,7 +6,7 @@ import ExperienceSection from "@/components/ExperienceSection";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[#faf9f6]">
+    <div className="min-h-screen bg-background">
       <HeroSection />
       <AboutSection />
       <SkillsSection />

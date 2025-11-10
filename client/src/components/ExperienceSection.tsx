@@ -1,59 +1,104 @@
-import { Briefcase } from "lucide-react";
+import { Briefcase, GraduationCap } from "lucide-react";
 import { ExperienceCard } from "./ui/brutalist-card";
 
 const ExperienceSection = () => {
   const experiences = [
     {
-      title: "Senior Full Stack Developer",
-      company: "TechStart Solutions",
-      period: "Jan 2023 – Present",
-      location: "San Francisco, CA",
+      title: "Head of Software & AI",
+      company: "Kind Oasis",
+      period: "November 2024 - October 2025",
+      location: "Milwaukee, WI",
       description:
-        "Lead development of scalable web applications using React and Node.js, managing a team of 3 junior developers and implementing best practices for code quality.",
-      achievements: ["Led team of 3 developers", "Delivered 5 major features", "Reduced bug reports by 40%"],
+        "Led all company efforts to drive operational efficiencies by leveraging custom software tools and generative artificial intelligence for a wellness products company.",
+      achievements: [
+        "Developed marketing requests tool reducing timelines",
+        "Implemented AI chatbot: 28.6% add-to-cart (4.3X industry avg)",
+        "Delivered 22% conversion rate (1.5X industry avg)",
+        "Generated 12,000% ROI at 6 month point"
+      ],
       color: "bg-[#00bcd4]",
     },
     {
-      title: "Frontend Developer",
-      company: "Digital Innovations Inc",
-      period: "Mar 2021 – Dec 2022",
-      location: "Austin, TX",
+      title: "Founder",
+      company: "GrowthScience AI",
+      period: "November 2022 - February 2025",
+      location: "Chicago, IL / Milwaukee, WI",
       description:
-        "Built responsive web applications using React and modern JavaScript frameworks, collaborating with design teams to create pixel-perfect user interfaces.",
-      achievements: ["Built 10+ responsive websites", "Improved load times by 35%", "Collaborated with 5 designers"],
+        "Founded AI agency helping growth-focused companies scale rapidly, empowering teams to increase output with fewer resources through custom AI assistants and agents.",
+      achievements: [
+        "Grew client base by 3x in first 6 months",
+        "Ran firm full-time for 3+ years profitably",
+        "Helped sneaker shop scale to 2nd location",
+        "Secured $250K pre-seed funding for SaaS client"
+      ],
       color: "bg-[#2196f3]",
     },
     {
-      title: "Junior Web Developer",
-      company: "Creative Web Studio",
-      period: "Jun 2019 – Feb 2021",
-      location: "Remote",
+      title: "Business Development Lead",
+      company: "Alexander Group",
+      period: "May 2018 - July 2019",
+      location: "Chicago, IL",
       description:
-        "Developed and maintained client websites using HTML, CSS, JavaScript, and WordPress, gaining experience in full project lifecycle.",
-      achievements: ["Delivered 15+ client projects", "Learned full-stack development", "Maintained 99% uptime"],
+        "Led manufacturing practice business development at leading sales consulting firm, implementing sales intelligence platforms and driving revenue growth.",
+      achievements: [
+        "Achieved 112% of quota in first fiscal year",
+        "Contributed to 8% overall revenue growth",
+        "Created Salesforce process that became firm standard",
+        "Led manufacturing & distribution practice"
+      ],
       color: "bg-[#4caf50]",
+    },
+    {
+      title: "Head of New Business",
+      company: "Elevate Studios",
+      period: "February 2017 - April 2018",
+      location: "Chicago, IL",
+      description:
+        "Drove new business development for digital agency, implementing CRM systems and creating efficient proposal processes.",
+      achievements: [
+        "Closed $300K in new business in first quarter",
+        "Secured 3 new clients via diversification strategy",
+        "Implemented new CRM & marketing automation",
+        "Increased team efficiency by 50% with new RFP process"
+      ],
+      color: "bg-[#ff9800]",
+    },
+    {
+      title: "Sales & Marketing Manager",
+      company: "MarcusEvans Group",
+      period: "October 2014 - April 2017",
+      location: "Chicago, IL",
+      description:
+        "Led sales and marketing for Higher Education CXO summit, consistently ranking as top revenue producer globally.",
+      achievements: [
+        "Doubled summit revenue to $500,000",
+        "Closed 18 of 22 companies with 90% renewal rate",
+        "Ranked top 40 of 500+ revenue producers globally",
+        "Maintained highest client retention at 90%"
+      ],
+      color: "bg-[#9c27b0]",
     },
   ];
 
   return (
-    <section id="experience" className="py-20 bg-[#faf9f6] relative overflow-hidden">
+    <section id="experience" className="py-20 bg-background relative overflow-hidden">
       {/* Decorative elements */}
-      <div className="absolute w-24 h-24 bg-[#ff9800] rounded-full border-4 border-black top-10 left-10 lg:z-auto -z-10"></div>
-      <div className="absolute w-16 h-16 bg-[#9c27b0] rounded-full border-4 border-black bottom-10 right-20 lg:z-auto -z-10"></div>
+      <div className="absolute w-24 h-24 bg-[#ff9800] rounded-full border-4 border-border top-10 left-10 lg:z-auto -z-10 opacity-60"></div>
+      <div className="absolute w-16 h-16 bg-[#9c27b0] rounded-full border-4 border-border bottom-10 right-20 lg:z-auto -z-10 opacity-60"></div>
 
       <div className="container mx-auto px-6">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <div className="inline-flex items-center gap-2 bg-white border-4 border-black rounded-full px-6 py-3 font-bold shadow-[4px_4px_0px_0px_#000000] mb-8">
+          <div className="inline-flex items-center gap-2 bg-card border-4 border-border rounded-full px-6 py-3 font-bold shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] mb-8">
             <Briefcase className="w-5 h-5 text-[#2196f3]" />
-            Professional Journey
+            <span className="text-foreground">Professional Journey</span>
           </div>
 
           <h2 className="text-5xl lg:text-7xl font-black mb-6">
             <span className="gradient-text">Experience</span>
           </h2>
 
-          <p className="text-xl text-gray-700 max-w-2xl mx-auto">Building the future, one project at a time</p>
+          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">15+ years of driving results through innovation and strategy</p>
         </div>
 
         {/* Experience Timeline */}
@@ -63,13 +108,13 @@ const ExperienceSection = () => {
               <div key={index} className="relative">
                 {/* Timeline line */}
                 {index < experiences.length - 1 && (
-                  <div className="absolute left-8 top-20 w-1 h-32 bg-gray-300 z-0"></div>
+                  <div className="absolute left-8 top-20 w-1 h-32 bg-muted z-0"></div>
                 )}
 
                 <div className="flex gap-8 relative z-10">
                   {/* Timeline dot */}
                   <div
-                    className={`w-16 h-16 ${exp.color} border-4 border-black rounded-full flex items-center justify-center flex-shrink-0 shadow-[4px_4px_0px_0px_#000000]`}
+                    className={`w-16 h-16 ${exp.color} border-4 border-border rounded-full flex items-center justify-center flex-shrink-0 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)]`}
                   >
                     <Briefcase className="w-8 h-8 text-white" />
                   </div>
@@ -90,21 +135,54 @@ const ExperienceSection = () => {
           </div>
         </div>
 
+        {/* Education Section */}
+        <div className="max-w-4xl mx-auto mt-20">
+          <div className="text-center mb-12">
+            <div className="inline-flex items-center gap-2 bg-card border-4 border-border rounded-full px-6 py-3 font-bold shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] mb-6">
+              <GraduationCap className="w-5 h-5 text-[#4caf50]" />
+              <span className="text-foreground">Education</span>
+            </div>
+          </div>
+
+          <div className="bg-card border-4 border-border rounded-2xl shadow-[8px_8px_0px_0px_rgba(255,255,255,0.3)] p-8">
+            <div className="flex items-start gap-6">
+              <div className="w-16 h-16 bg-[#4caf50] border-4 border-border rounded-full flex items-center justify-center flex-shrink-0 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)]">
+                <GraduationCap className="w-8 h-8 text-white" />
+              </div>
+              <div className="flex-1">
+                <h3 className="text-2xl font-black text-foreground mb-2">Drake University</h3>
+                <p className="text-lg text-[#00bcd4] font-bold mb-2">BA in English | Minor in Philosophy & Film Studies</p>
+                <p className="text-muted-foreground mb-4">2006 - 2010 | Des Moines, IA</p>
+                <p className="text-muted-foreground leading-relaxed">
+                  Academic focus on connections across different schools of philosophy and their representation in modern literary works. Senior thesis on the philosophy of Christianity, exploring how allegory and metaphor inform different understandings of text. Directed a short film as part of minor.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
         {/* CTA Section */}
         <div id="contact" className="text-center mt-20">
-          <div className="bg-white border-4 border-black rounded-2xl shadow-[8px_8px_0px_0px_#000000] transition-all duration-200 hover:shadow-[12px_12px_0px_0px_#000000] hover:translate-x-[-2px] hover:translate-y-[-2px] max-w-2xl mx-auto p-8 bg-gradient-to-r from-[#00bcd4] to-[#2196f3] text-white">
-            <h3 className="text-3xl font-black mb-4">Ready to Work Together?</h3>
-            <p className="text-lg mb-6 opacity-90">
-              Let's create something amazing together. I'm always excited to take on new challenges and build innovative
-              solutions.
+          <div className="border-4 border-border rounded-2xl shadow-[8px_8px_0px_0px_rgba(255,255,255,0.3)] transition-all duration-200 hover:shadow-[12px_12px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-2px] hover:translate-y-[-2px] max-w-2xl mx-auto p-8 bg-gradient-to-r from-[#00bcd4] to-[#2196f3]">
+            <h3 className="text-3xl font-black mb-4 text-white">Ready to Work Together?</h3>
+            <p className="text-lg mb-6 text-white opacity-90">
+              Let's leverage AI to help your team learn faster, work smarter, and become irreplaceable. I'm always excited to take on new challenges and build innovative solutions.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
-              <button className="bg-white text-[#00bcd4] px-8 py-4 rounded-2xl font-bold border-4 border-black shadow-[4px_4px_0px_0px_#000000] hover:shadow-[6px_6px_0px_0px_#000000] hover:translate-x-[-1px] hover:translate-y-[-1px] transition-all">
+              <a
+                href="mailto:tom@growthscience.ai"
+                className="bg-white text-[#00bcd4] px-8 py-4 rounded-2xl font-bold border-4 border-border shadow-[4px_4px_0px_0px_rgba(0,0,0,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,0.3)] hover:translate-x-[-1px] hover:translate-y-[-1px] transition-all"
+              >
                 Get In Touch
-              </button>
-              <button className="bg-transparent border-4 border-white text-white px-8 py-4 rounded-2xl font-bold shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-1px] hover:translate-y-[-1px] transition-all">
-                View Resume
-              </button>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/tpanos/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-transparent border-4 border-white text-white px-8 py-4 rounded-2xl font-bold shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-1px] hover:translate-y-[-1px] transition-all"
+              >
+                View LinkedIn
+              </a>
             </div>
           </div>
         </div>
@@ -114,4 +192,3 @@ const ExperienceSection = () => {
 };
 
 export default ExperienceSection;
-

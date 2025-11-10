@@ -3,14 +3,14 @@ import { cn } from "@/lib/utils";
 import { cva } from "class-variance-authority";
 
 const brutalistCardVariants = cva(
-  "bg-white border-4 border-black rounded-2xl transition-all duration-200",
+  "bg-card border-4 border-border rounded-2xl transition-all duration-200",
   {
     variants: {
       shadow: {
-        sm: "shadow-[4px_4px_0px_0px_#000000] hover:shadow-[6px_6px_0px_0px_#000000]",
-        md: "shadow-[6px_6px_0px_0px_#000000] hover:shadow-[8px_8px_0px_0px_#000000]",
-        lg: "shadow-[8px_8px_0px_0px_#000000] hover:shadow-[12px_12px_0px_0px_#000000]",
-        xl: "shadow-[12px_12px_0px_0px_#000000] hover:shadow-[16px_16px_0px_0px_#000000]"
+        sm: "shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)]",
+        md: "shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[8px_8px_0px_0px_rgba(255,255,255,0.3)]",
+        lg: "shadow-[8px_8px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[12px_12px_0px_0px_rgba(255,255,255,0.3)]",
+        xl: "shadow-[12px_12px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[16px_16px_0px_0px_rgba(255,255,255,0.3)]"
       },
       hover: {
         none: "",
@@ -77,15 +77,15 @@ const SkillCard = React.forwardRef<
         </div>
       </div>
 
-      <p className="text-gray-700 mb-4">{description}</p>
+      <p className="text-muted-foreground mb-4">{description}</p>
 
       <div className="flex items-center gap-2">
-        <span className="text-sm font-bold text-gray-600">{level} Level</span>
+        <span className="text-sm font-bold text-muted-foreground">{level} Level</span>
         <div className="flex gap-1">
           {[...Array(5)].map((_, i) => (
             <svg
               key={i}
-              className={`w-4 h-4 ${i < stars ? "text-yellow-400 fill-current" : "text-gray-300"}`}
+              className={`w-4 h-4 ${i < stars ? "text-yellow-400 fill-current" : "text-muted"}`}
               fill="currentColor"
               viewBox="0 0 20 20"
             >
@@ -201,7 +201,7 @@ const ProjectCard = React.forwardRef<
               </div>
             </div>
 
-            <p className="text-gray-700 mb-6 leading-relaxed">{description}</p>
+            <p className="text-card-foreground mb-6 leading-relaxed">{description}</p>
 
             <div className="flex flex-wrap gap-2">
               {technologies.map((tech, techIndex) => (
@@ -233,8 +233,8 @@ const FeatureCard = React.forwardRef<
   return (
     <BrutalistCard ref={ref} shadow="lg" hover="float" className={cn("text-center", className)} {...props}>
       <div className="text-4xl mb-4">{icon}</div>
-      <h3 className="text-lg font-bold mb-2">{title}</h3>
-      <p className="text-gray-600 text-sm">{description}</p>
+      <h3 className="text-lg font-bold mb-2 text-foreground">{title}</h3>
+      <p className="text-muted-foreground text-sm">{description}</p>
       <div className="w-12 h-1 bg-[#00bcd4] mx-auto mt-4"></div>
     </BrutalistCard>
   );
@@ -253,7 +253,7 @@ const SimpleProjectCard = React.forwardRef<
   return (
     <BrutalistCard ref={ref} shadow="lg" hover="float" className={className} {...props}>
       <h4 className="text-2xl font-black mb-4 gradient-text">{title}</h4>
-      <p className="text-gray-700 mb-6 leading-relaxed">{description}</p>
+      <p className="text-card-foreground mb-6 leading-relaxed">{description}</p>
       <div className="flex flex-wrap gap-2">
         {technologies.map((tech, techIndex) => (
           <span
@@ -288,8 +288,8 @@ const StatCard = React.forwardRef<
       {...props}
     >
       <div className="flex justify-center mb-4">{icon}</div>
-      <div className="text-3xl font-black text-black mb-2">{number}</div>
-      <div className="text-sm font-bold text-gray-700">{label}</div>
+      <div className="text-3xl font-black text-foreground mb-2">{number}</div>
+      <div className="text-sm font-bold text-foreground">{label}</div>
     </BrutalistCard>
   );
 });
@@ -312,12 +312,12 @@ const ExperienceCard = React.forwardRef<
     <BrutalistCard ref={ref} shadow="lg" hover="float" padding="lg" className={className} {...props}>
       <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between mb-4">
         <div>
-          <h3 className="text-2xl font-black mb-2">{title}</h3>
+          <h3 className="text-2xl font-black mb-2 text-foreground">{title}</h3>
           <h4 className="text-xl font-bold text-[#00bcd4] mb-2">{company}</h4>
         </div>
 
         <div className="flex flex-col lg:items-end gap-2">
-          <div className="flex items-center gap-2 text-gray-600">
+          <div className="flex items-center gap-2 text-muted-foreground">
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path
                 strokeLinecap="round"
@@ -328,7 +328,7 @@ const ExperienceCard = React.forwardRef<
             </svg>
             <span className="font-medium">{period}</span>
           </div>
-          <div className="flex items-center gap-2 text-gray-600">
+          <div className="flex items-center gap-2 text-muted-foreground">
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path
                 strokeLinecap="round"
@@ -343,17 +343,17 @@ const ExperienceCard = React.forwardRef<
         </div>
       </div>
 
-      <p className="text-gray-700 mb-6 leading-relaxed">{description}</p>
+      <p className="text-card-foreground mb-6 leading-relaxed">{description}</p>
 
       {/* Achievements */}
       {achievements.length > 0 && (
         <div className="space-y-2 mb-6">
-          <h5 className="font-bold text-gray-800 mb-3">Key Achievements:</h5>
+          <h5 className="font-bold text-foreground mb-3">Key Achievements:</h5>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-3">
             {achievements.map((achievement, achIndex) => (
               <div key={achIndex} className="flex items-center gap-2">
                 <div className="w-2 h-2 bg-[#00bcd4] rounded-full"></div>
-                <span className="text-sm text-gray-700">{achievement}</span>
+                <span className="text-sm text-muted-foreground">{achievement}</span>
               </div>
             ))}
           </div>

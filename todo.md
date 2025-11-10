@@ -1,0 +1,14 @@
+# Project TODO
+
+- [x] Extract information from Tom's resume and LinkedIn profile
+- [x] Review existing websites for design inspiration and content
+- [x] Set up dark mode theme with professional color palette
+- [x] Create hero section with professional introduction
+- [x] Add professional experience section
+- [x] Add skills and expertise section
+- [x] Add education section
+- [x] Add contact/CTA section
+- [x] Update all components to use semantic colors for dark mode
+- [x] Add key achievements and case studies section
+- [x] Optimize for mobile devices
+- [x] Test all sections and links in browser

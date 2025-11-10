@@ -1,6 +1,6 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faMapMarkerAlt } from "@fortawesome/free-solid-svg-icons";
-import { faGithub, faLinkedin, faXTwitter } from "@fortawesome/free-brands-svg-icons";
+import { faMapMarkerAlt, faEnvelope, faPhone } from "@fortawesome/free-solid-svg-icons";
+import { faLinkedin } from "@fortawesome/free-brands-svg-icons";
 
 const HeroSection = () => {
   const scrollToSection = (sectionId: string) => {
@@ -13,106 +13,104 @@ const HeroSection = () => {
     }
   };
 
-  const handleExternalPortfolio = () => {
-    // This could link to an external portfolio or open a modal
-    // For now, we'll scroll to the skills section to showcase abilities
-    scrollToSection("skills");
-  };
   return (
-    <section className="relative min-h-screen bg-[#faf9f6] overflow-hidden">
+    <section className="relative min-h-screen bg-background overflow-hidden">
       {/* Decorative elements */}
-      <div className="absolute w-32 h-32 bg-[#00bcd4] rounded-full border-4 border-black top-10 right-10 lg:z-auto -z-10"></div>
-      <div className="absolute w-20 h-20 bg-[#2196f3] rounded-full border-4 border-black top-32 right-32 lg:z-auto -z-10"></div>
-      <div className="absolute w-16 h-16 bg-[#a8f0dc] rounded-full border-4 border-black top-20 right-52 lg:z-auto -z-10"></div>
+      <div className="absolute w-32 h-32 bg-[#00bcd4] rounded-full border-4 border-border top-10 right-10 lg:z-auto -z-10 opacity-80"></div>
+      <div className="absolute w-20 h-20 bg-[#2196f3] rounded-full border-4 border-border top-32 right-32 lg:z-auto -z-10 opacity-80"></div>
+      <div className="absolute w-16 h-16 bg-[#4caf50] rounded-full border-4 border-border top-20 right-52 lg:z-auto -z-10 opacity-80"></div>
 
       <div className="container mx-auto px-6 py-12 lg:pt-4">
         <div className="grid lg:grid-cols-2 gap-12 items-center min-h-screen">
           {/* Left side - Content */}
           <div className="space-y-8">
             {/* Location badge */}
-            <div className="inline-flex items-center gap-2 bg-[#a8f0dc] border-4 border-black rounded-full px-6 py-3 font-bold shadow-[4px_4px_0px_0px_#000000]">
-              <FontAwesomeIcon icon={faMapMarkerAlt} className="w-5 h-5" />
-              San Francisco
+            <div className="inline-flex items-center gap-2 bg-[#00bcd4] border-4 border-border rounded-full px-6 py-3 font-bold shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)]">
+              <FontAwesomeIcon icon={faMapMarkerAlt} className="w-5 h-5 text-background" />
+              <span className="text-background">Milwaukee, WI</span>
             </div>
 
             {/* Main heading */}
             <div className="space-y-4">
               <h1 className="text-6xl lg:text-8xl font-black leading-tight">
-                <span className="gradient-text">Alex</span>
+                <span className="gradient-text">Tom</span>
                 <br />
-                <span className="gradient-text">Morgan</span>
-                <span className="text-black">|</span>
+                <span className="gradient-text">Panos</span>
+                <span className="text-foreground">|</span>
               </h1>
 
               <h2 className="text-2xl lg:text-3xl font-bold text-[#00bcd4]">
-                Full-Stack Developer | React & Node.js
+                AI Researcher/Prompt Engineer
               </h2>
             </div>
 
             {/* Description */}
-            <p className="text-lg lg:text-xl text-gray-700 max-w-2xl leading-relaxed">
-              Passionate full-stack developer with expertise in modern web technologies. I create scalable, user-centric
-              applications that solve real-world problems with clean code and innovative design.
+            <p className="text-lg lg:text-xl text-muted-foreground max-w-2xl leading-relaxed">
+              Passionate AI consultant and researcher with 15+ years of experience in business development and 4 years dedicated to AI. I help companies leverage AI to learn faster, work smarter, and become irreplaceable through innovative solutions and strategic implementation.
             </p>
 
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 items-start sm:items-center">
-              <button
-                onClick={() => scrollToSection("contact")}
-                className="bg-[#00bcd4] text-white border-4 border-black rounded-2xl font-bold transition-all duration-200 shadow-[4px_4px_0px_0px_#000000] hover:shadow-[6px_6px_0px_0px_#000000] hover:translate-x-[-1px] hover:translate-y-[-1px] px-8 py-4 text-lg w-full sm:w-auto"
+              <a
+                href="mailto:tom@growthscience.ai"
+                className="bg-[#00bcd4] text-background border-4 border-border rounded-2xl font-bold transition-all duration-200 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-1px] hover:translate-y-[-1px] px-8 py-4 text-lg w-full sm:w-auto text-center"
               >
                 Get In Touch
-              </button>
+              </a>
               <button
-                onClick={() => scrollToSection("projects")}
-                className="bg-white text-[#2196f3] border-4 border-[#2196f3] rounded-2xl font-bold transition-all duration-200 shadow-[4px_4px_0px_0px_#000000] hover:shadow-[6px_6px_0px_0px_#000000] hover:translate-x-[-1px] hover:translate-y-[-1px] px-8 py-4 text-lg w-full sm:w-auto"
+                onClick={() => scrollToSection("experience")}
+                className="bg-transparent text-[#2196f3] border-4 border-[#2196f3] rounded-2xl font-bold transition-all duration-200 shadow-[4px_4px_0px_0px_rgba(33,150,243,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(33,150,243,0.3)] hover:translate-x-[-1px] hover:translate-y-[-1px] px-8 py-4 text-lg w-full sm:w-auto"
               >
-                View Projects
+                View Experience
               </button>
-              <button
-                onClick={handleExternalPortfolio}
-                className="bg-[#ff9800] text-white border-4 border-black rounded-2xl font-bold transition-all duration-200 shadow-[4px_4px_0px_0px_#000000] hover:shadow-[6px_6px_0px_0px_#000000] hover:translate-x-[-1px] hover:translate-y-[-1px] px-8 py-4 text-lg w-full sm:w-auto"
+              <a
+                href="https://tom-panos.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-[#ff9800] text-background border-4 border-border rounded-2xl font-bold transition-all duration-200 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-1px] hover:translate-y-[-1px] px-8 py-4 text-lg w-full sm:w-auto text-center"
               >
-                Main Portfolio
-              </button>
+                Main Website
+              </a>
             </div>
 
-            {/* Social Links */}
-            <div className="flex gap-4">
+            {/* Contact Links */}
+            <div className="flex gap-4 flex-wrap">
               <a
-                href="#"
-                className="w-16 h-16 border-4 border-black rounded-2xl flex items-center justify-center text-2xl transition-all duration-200 shadow-[4px_4px_0px_0px_#000000] hover:shadow-[6px_6px_0px_0px_#000000] hover:translate-x-[-1px] hover:translate-y-[-1px] bg-[#9c27b0]"
-              >
-                <FontAwesomeIcon icon={faGithub} className="w-8 h-8 text-white" />
-              </a>
-              <a
-                href="#"
-                className="w-16 h-16 border-4 border-black rounded-2xl flex items-center justify-center text-2xl transition-all duration-200 shadow-[4px_4px_0px_0px_#000000] hover:shadow-[6px_6px_0px_0px_#000000] hover:translate-x-[-1px] hover:translate-y-[-1px] bg-[#00bcd4]"
+                href="https://www.linkedin.com/in/tpanos/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-16 h-16 border-4 border-border rounded-2xl flex items-center justify-center text-2xl transition-all duration-200 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-1px] hover:translate-y-[-1px] bg-[#0077b5]"
               >
                 <FontAwesomeIcon icon={faLinkedin} className="w-8 h-8 text-white" />
               </a>
               <a
-                href="#"
-                className="w-16 h-16 border-4 border-black rounded-2xl flex items-center justify-center text-2xl transition-all duration-200 shadow-[4px_4px_0px_0px_#000000] hover:shadow-[6px_6px_0px_0px_#000000] hover:translate-x-[-1px] hover:translate-y-[-1px] bg-[#e91e63]"
+                href="mailto:tom@growthscience.ai"
+                className="w-16 h-16 border-4 border-border rounded-2xl flex items-center justify-center text-2xl transition-all duration-200 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-1px] hover:translate-y-[-1px] bg-[#00bcd4]"
               >
-                <FontAwesomeIcon icon={faXTwitter} className="w-8 h-8 text-white" />
+                <FontAwesomeIcon icon={faEnvelope} className="w-8 h-8 text-white" />
+              </a>
+              <a
+                href="tel:+15153448277"
+                className="w-16 h-16 border-4 border-border rounded-2xl flex items-center justify-center text-2xl transition-all duration-200 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-1px] hover:translate-y-[-1px] bg-[#4caf50]"
+              >
+                <FontAwesomeIcon icon={faPhone} className="w-8 h-8 text-white" />
               </a>
             </div>
           </div>
 
-          {/* Right side - KP Logo */}
+          {/* Right side - Initials Logo */}
           <div className="flex justify-center lg:justify-end">
             <div className="relative">
               {/* Decorative frame */}
-              <div className="bg-white border-4 border-black rounded-2xl shadow-[8px_8px_0px_0px_#000000] transition-all duration-200 hover:shadow-[12px_12px_0px_0px_#000000] hover:translate-x-[-2px] hover:translate-y-[-2px] w-80 h-80 flex items-center justify-center">
-                <span className="text-8xl font-black gradient-text">AM</span>
+              <div className="bg-card border-4 border-border rounded-2xl shadow-[8px_8px_0px_0px_rgba(255,255,255,0.3)] transition-all duration-200 hover:shadow-[12px_12px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-2px] hover:translate-y-[-2px] w-80 h-80 flex items-center justify-center">
+                <span className="text-9xl font-black gradient-text">TP</span>
               </div>
 
               {/* Decorative circles around the frame */}
-              <div className="absolute w-12 h-12 bg-[#2196f3] rounded-full border-4 border-black -top-6 -left-6 lg:z-auto -z-10"></div>
-              <div className="absolute w-8 h-8 bg-[#00bcd4] rounded-full border-4 border-black -top-4 -right-4 lg:z-auto -z-10"></div>
-              <div className="absolute w-10 h-10 bg-[#a8f0dc] rounded-full border-4 border-black -bottom-5 -left-5 lg:z-auto -z-10"></div>
-              <div className="absolute w-6 h-6 bg-[#ff9800] rounded-full border-4 border-black -bottom-3 -right-3 lg:z-auto -z-10"></div>
+              <div className="absolute w-12 h-12 bg-[#2196f3] rounded-full border-4 border-border -top-6 -left-6 lg:z-auto -z-10 opacity-80"></div>
+              <div className="absolute w-8 h-8 bg-[#00bcd4] rounded-full border-4 border-border -top-4 -right-4 lg:z-auto -z-10 opacity-80"></div>
+              <div className="absolute w-10 h-10 bg-[#4caf50] rounded-full border-4 border-border -bottom-5 -left-5 lg:z-auto -z-10 opacity-80"></div>
+              <div className="absolute w-6 h-6 bg-[#ff9800] rounded-full border-4 border-border -bottom-3 -right-3 lg:z-auto -z-10 opacity-80"></div>
             </div>
           </div>
         </div>
@@ -122,4 +120,3 @@ const HeroSection = () => {
 };
 
 export default HeroSection;
-

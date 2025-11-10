@@ -5,60 +5,72 @@ const ProjectsSection = () => {
   const projects = [
     {
       id: "01",
-      title: "TaskFlow Pro",
+      title: "Kind Oasis AI Chatbot",
       description:
-        "Modern project management application with real-time collaboration, team chat, and advanced task tracking features for remote teams.",
-      technologies: ["React", "Node.js", "MongoDB", "Socket.io", "JWT"],
-      bgColor: "bg-gradient-to-br from-purple-500 to-blue-600",
+        "Revolutionary AI chatbot for ecommerce wellness products achieving 28.6% add-to-cart rate (4.3X industry average) and 22% conversion rate (1.5X industry average), generating over 12,000% ROI at the 6-month mark.",
+      technologies: ["Generative AI", "NLP", "E-commerce Integration", "Custom Prompts", "Analytics"],
+      bgColor: "bg-gradient-to-br from-purple-600 to-blue-600",
       textColor: "text-white",
     },
     {
       id: "02",
-      title: "EcoTracker",
+      title: "Marketing Automation System",
       description:
-        "Environmental impact tracking application helping users monitor their carbon footprint and discover sustainable lifestyle choices.",
-      technologies: ["Vue.js", "Express.js", "PostgreSQL", "Chart.js", "Stripe"],
-      bgColor: "bg-gradient-to-br from-cyan-400 to-blue-500",
+        "Company-wide marketing requests tool that dramatically reduced timelines and eliminated miscommunication, streamlining operations for a growing wellness products company.",
+      technologies: ["Workflow Automation", "CRM Integration", "No-Code Platforms", "Process Optimization"],
+      bgColor: "bg-gradient-to-br from-cyan-500 to-blue-600",
       textColor: "text-white",
     },
   ];
 
   const additionalProjects = [
     {
-      title: "RecipeShare",
+      title: "SaaS Startup Fundraising",
       description:
-        "Social recipe sharing platform where food enthusiasts can discover, save, and share their favorite recipes with a vibrant community.",
-      technologies: ["React.js", "Node.js", "Express.js", "MongoDB"],
+        "Developed comprehensive VC pitch deck and fundraising strategy for pre-seed SaaS startup, resulting in successful $250K funding round within 90 days of engagement.",
+      technologies: ["Pitch Development", "Business Strategy", "VC Relations", "Market Analysis"],
     },
     {
-      title: "FitnessTracker",
+      title: "Boutique E-commerce Growth",
       description:
-        "Comprehensive fitness tracking application with workout logging, progress visualization, and personalized fitness recommendations.",
-      technologies: ["React Native", "Node.js", "MySQL", "Chart.js"],
+        "Implemented SEO-optimized website and digital marketing strategy for boutique sneaker shop, increasing traffic and online sales to enable opening of second physical location within 12 months.",
+      technologies: ["SEO", "Web Design", "Digital Marketing", "E-commerce Strategy"],
+    },
+    {
+      title: "Property Management AI Assistant",
+      description:
+        "Built custom AI solution that reduced property description writing time by 75% for large property management firm, dramatically improving team efficiency and output quality.",
+      technologies: ["GPT-4", "Prompt Engineering", "API Integration", "Workflow Automation"],
+    },
+    {
+      title: "Investment Firm Chatbot",
+      description:
+        "Created AI-powered chatbot that significantly improved customer service response times for investment firm, enhancing client satisfaction and operational efficiency.",
+      technologies: ["Conversational AI", "Financial Services", "Customer Service", "Integration"],
     },
   ];
 
   return (
-    <section id="projects" className="py-20 bg-[#faf9f6] relative overflow-hidden">
+    <section id="projects" className="py-20 bg-background relative overflow-hidden">
       {/* Decorative elements */}
-      <div className="absolute w-32 h-32 bg-[#e91e63] rounded-full border-4 border-black top-20 right-10 lg:z-auto -z-10"></div>
-      <div className="absolute w-20 h-20 bg-[#00bcd4] rounded-full border-4 border-black bottom-20 left-10 lg:z-auto -z-10"></div>
+      <div className="absolute w-32 h-32 bg-[#e91e63] rounded-full border-4 border-border top-20 right-10 lg:z-auto -z-10 opacity-60"></div>
+      <div className="absolute w-20 h-20 bg-[#00bcd4] rounded-full border-4 border-border bottom-20 left-10 lg:z-auto -z-10 opacity-60"></div>
 
       <div className="container mx-auto px-6">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <div className="inline-flex items-center gap-2 bg-white border-4 border-black rounded-full px-6 py-3 font-bold shadow-[4px_4px_0px_0px_#000000] mb-8">
+          <div className="inline-flex items-center gap-2 bg-card border-4 border-border rounded-full px-6 py-3 font-bold shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] mb-8">
             <Star className="w-5 h-5 text-yellow-500" />
-            Featured Work
+            <span className="text-foreground">Featured Work</span>
             <span className="text-xl">⚡</span>
           </div>
 
           <h2 className="text-5xl lg:text-7xl font-black mb-6">
-            <span className="gradient-text">Creative Projects</span>
+            <span className="gradient-text">Key Achievements</span>
           </h2>
 
-          <p className="text-xl text-gray-700 max-w-2xl mx-auto">
-            Innovative solutions crafted with passion and precision
+          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+            AI-powered solutions delivering measurable business impact
           </p>
         </div>
 
@@ -73,8 +85,8 @@ const ProjectsSection = () => {
               bgColor={project.bgColor}
               textColor={project.textColor}
               projectId={project.id}
-              onExternalClick={() => console.log("External link clicked")}
-              onGithubClick={() => console.log("GitHub link clicked")}
+              onExternalClick={() => window.open("https://tom-panos.com", "_blank")}
+              onGithubClick={() => window.open("https://www.linkedin.com/in/tpanos/", "_blank")}
             />
           ))}
         </div>
@@ -82,7 +94,7 @@ const ProjectsSection = () => {
         {/* Additional Projects */}
         <div>
           <h3 className="text-3xl font-black mb-8 text-center">
-            <span className="gradient-text">More Creative Work</span>
+            <span className="gradient-text">More Success Stories</span>
           </h3>
 
           <div className="grid md:grid-cols-2 gap-8">
@@ -102,4 +114,3 @@ const ProjectsSection = () => {
 };
 
 export default ProjectsSection;
-
