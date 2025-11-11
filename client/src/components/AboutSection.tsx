@@ -46,9 +46,6 @@ const AboutSection = () => {
 
   return (
     <section id="about" className="py-20 bg-background relative overflow-hidden">
-      {/* Decorative elements */}
-      <div className="absolute w-24 h-24 bg-[#00bcd4] rounded-full border-4 border-border top-20 left-10 lg:z-auto -z-10 opacity-60"></div>
-      <div className="absolute w-16 h-16 bg-[#ff9800] rounded-full border-4 border-border bottom-20 right-20 lg:z-auto -z-10 opacity-60"></div>
 
       <div className="container mx-auto px-6">
         <div className="grid lg:grid-cols-2 gap-16 items-start">

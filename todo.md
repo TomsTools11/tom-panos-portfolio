@@ -14,3 +14,4 @@
 - [x] Test all sections and links in browser
 
 - [x] Fix light green background colors for better readability in dark mode
+- [x] Remove decorative bubble graphic from About section
