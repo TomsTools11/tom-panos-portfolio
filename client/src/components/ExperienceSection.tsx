@@ -46,7 +46,7 @@ const ExperienceSection = () => {
         "Created Salesforce process that became firm standard",
         "Led manufacturing & distribution practice"
       ],
-      color: "bg-[#4caf50]",
+      color: "bg-[#2196f3]",
     },
     {
       title: "Head of New Business",
@@ -61,7 +61,7 @@ const ExperienceSection = () => {
         "Implemented new CRM & marketing automation",
         "Increased team efficiency by 50% with new RFP process"
       ],
-      color: "bg-[#ff9800]",
+      color: "bg-[#2196f3]",
     },
     {
       title: "Sales & Marketing Manager",
@@ -76,15 +76,15 @@ const ExperienceSection = () => {
         "Ranked top 40 of 500+ revenue producers globally",
         "Maintained highest client retention at 90%"
       ],
-      color: "bg-[#9c27b0]",
+      color: "bg-[#2196f3]",
     },
   ];
 
   return (
     <section id="experience" className="py-20 bg-background relative overflow-hidden">
       {/* Decorative elements */}
-      <div className="absolute w-24 h-24 bg-[#ff9800] rounded-full border-4 border-border top-10 left-10 lg:z-auto -z-10 opacity-60"></div>
-      <div className="absolute w-16 h-16 bg-[#9c27b0] rounded-full border-4 border-border bottom-10 right-20 lg:z-auto -z-10 opacity-60"></div>
+      <div className="absolute w-24 h-24 bg-[#2196f3] rounded-full border-4 border-border top-10 left-10 lg:z-auto -z-10 opacity-60"></div>
+      <div className="absolute w-16 h-16 bg-[#2196f3] rounded-full border-4 border-border bottom-10 right-20 lg:z-auto -z-10 opacity-60"></div>
 
       <div className="container mx-auto px-6">
         {/* Section Header */}
@@ -139,14 +139,14 @@ const ExperienceSection = () => {
         <div className="max-w-4xl mx-auto mt-20">
           <div className="text-center mb-12">
             <div className="inline-flex items-center gap-2 bg-card border-4 border-border rounded-full px-6 py-3 font-bold shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] mb-6">
-              <GraduationCap className="w-5 h-5 text-[#4caf50]" />
+              <GraduationCap className="w-5 h-5 text-[#2196f3]" />
               <span className="text-foreground">Education</span>
             </div>
           </div>
 
           <div className="bg-card border-4 border-border rounded-2xl shadow-[8px_8px_0px_0px_rgba(255,255,255,0.3)] p-8">
             <div className="flex items-start gap-6">
-              <div className="w-16 h-16 bg-[#4caf50] border-4 border-border rounded-full flex items-center justify-center flex-shrink-0 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)]">
+              <div className="w-16 h-16 bg-[#2196f3] border-4 border-border rounded-full flex items-center justify-center flex-shrink-0 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)]">
                 <GraduationCap className="w-8 h-8 text-white" />
               </div>
               <div className="flex-1">

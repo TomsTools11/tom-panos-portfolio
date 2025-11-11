@@ -19,3 +19,4 @@
 - [x] Replace remaining turquoise colors in HeroSection, AboutSection, and other components
 - [x] Update HeroSection button text and styling
 - [x] Replace TP text with custom avatar image in hero section
+- [x] Update experience timeline dots to consistent blue color
