@@ -207,7 +207,7 @@ const ProjectCard = React.forwardRef<
               {technologies.map((tech, techIndex) => (
                 <span
                   key={techIndex}
-                  className="px-3 py-1 bg-[#a8f0dc] border-2 border-black rounded-full text-sm font-bold"
+                  className="px-3 py-1 bg-[#1565c0] border-2 border-border rounded-full text-sm font-bold text-white"
                 >
                   {tech}
                 </span>
@@ -278,7 +278,7 @@ const StatCard = React.forwardRef<
     label: string;
     bgColor?: string;
   }
->(({ icon, number, label, bgColor = "bg-[#a8f0dc]", className, ...props }, ref) => {
+>(({ icon, number, label, bgColor = "bg-[#1565c0]", className, ...props }, ref) => {
   return (
     <BrutalistCard
       ref={ref}
@@ -288,8 +288,8 @@ const StatCard = React.forwardRef<
       {...props}
     >
       <div className="flex justify-center mb-4">{icon}</div>
-      <div className="text-3xl font-black text-foreground mb-2">{number}</div>
-      <div className="text-sm font-bold text-foreground">{label}</div>
+      <div className="text-3xl font-black text-white mb-2">{number}</div>
+      <div className="text-sm font-bold text-white">{label}</div>
     </BrutalistCard>
   );
 });

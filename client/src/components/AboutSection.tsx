@@ -4,22 +4,22 @@ import { StatCard, EmojiCard } from "./ui/brutalist-card";
 const AboutSection = () => {
   const stats = [
     {
-      icon: <Target className="w-8 h-8 text-[#00bcd4]" />,
+      icon: <Target className="w-8 h-8 text-white" />,
       number: "15+",
       label: "Years Experience",
     },
     {
-      icon: <Zap className="w-8 h-8 text-[#2196f3]" />,
+      icon: <Zap className="w-8 h-8 text-white" />,
       number: "4+",
       label: "Years in AI",
     },
     {
-      icon: <TrendingUp className="w-8 h-8 text-[#4caf50]" />,
+      icon: <TrendingUp className="w-8 h-8 text-white" />,
       number: "12,000%",
       label: "ROI Achieved",
     },
     {
-      icon: <Bot className="w-8 h-8 text-[#9c27b0]" />,
+      icon: <Bot className="w-8 h-8 text-white" />,
       number: "28.6%",
       label: "Chatbot Conversion",
     },

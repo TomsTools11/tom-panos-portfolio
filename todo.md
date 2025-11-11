@@ -12,3 +12,5 @@
 - [x] Add key achievements and case studies section
 - [x] Optimize for mobile devices
 - [x] Test all sections and links in browser
+
+- [x] Fix light green background colors for better readability in dark mode
