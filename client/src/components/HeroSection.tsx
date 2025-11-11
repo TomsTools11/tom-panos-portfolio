@@ -16,7 +16,7 @@ const HeroSection = () => {
   return (
     <section className="relative min-h-screen bg-background overflow-hidden">
       {/* Decorative elements */}
-      <div className="absolute w-32 h-32 bg-[#00bcd4] rounded-full border-4 border-border top-10 right-10 lg:z-auto -z-10 opacity-80"></div>
+      <div className="absolute w-32 h-32 bg-[#2196f3] rounded-full border-4 border-border top-10 right-10 lg:z-auto -z-10 opacity-80"></div>
       <div className="absolute w-20 h-20 bg-[#2196f3] rounded-full border-4 border-border top-32 right-32 lg:z-auto -z-10 opacity-80"></div>
       <div className="absolute w-16 h-16 bg-[#4caf50] rounded-full border-4 border-border top-20 right-52 lg:z-auto -z-10 opacity-80"></div>
 
@@ -25,7 +25,7 @@ const HeroSection = () => {
           {/* Left side - Content */}
           <div className="space-y-8">
             {/* Location badge */}
-            <div className="inline-flex items-center gap-2 bg-[#00bcd4] border-4 border-border rounded-full px-6 py-3 font-bold shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)]">
+            <div className="inline-flex items-center gap-2 bg-[#2196f3] border-4 border-border rounded-full px-6 py-3 font-bold shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)]">
               <FontAwesomeIcon icon={faMapMarkerAlt} className="w-5 h-5 text-background" />
               <span className="text-background">Milwaukee, WI</span>
             </div>
@@ -39,7 +39,7 @@ const HeroSection = () => {
                 <span className="text-foreground">|</span>
               </h1>
 
-              <h2 className="text-2xl lg:text-3xl font-bold text-[#00bcd4]">
+              <h2 className="text-2xl lg:text-3xl font-bold text-[#2196f3]">
                 AI Researcher/Prompt Engineer
               </h2>
             </div>
@@ -53,7 +53,7 @@ const HeroSection = () => {
             <div className="flex flex-col sm:flex-row gap-4 items-start sm:items-center">
               <a
                 href="mailto:tom@growthscience.ai"
-                className="bg-[#00bcd4] text-background border-4 border-border rounded-2xl font-bold transition-all duration-200 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-1px] hover:translate-y-[-1px] px-8 py-4 text-lg w-full sm:w-auto text-center"
+                className="bg-[#2196f3] text-white border-4 border-border rounded-2xl font-bold transition-all duration-200 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-1px] hover:translate-y-[-1px] px-8 py-4 text-lg w-full sm:w-auto text-center"
               >
                 Get In Touch
               </a>
@@ -85,7 +85,7 @@ const HeroSection = () => {
               </a>
               <a
                 href="mailto:tom@growthscience.ai"
-                className="w-16 h-16 border-4 border-border rounded-2xl flex items-center justify-center text-2xl transition-all duration-200 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-1px] hover:translate-y-[-1px] bg-[#00bcd4]"
+                className="w-16 h-16 border-4 border-border rounded-2xl flex items-center justify-center text-2xl transition-all duration-200 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-1px] hover:translate-y-[-1px] bg-[#2196f3]"
               >
                 <FontAwesomeIcon icon={faEnvelope} className="w-8 h-8 text-white" />
               </a>
@@ -108,7 +108,7 @@ const HeroSection = () => {
 
               {/* Decorative circles around the frame */}
               <div className="absolute w-12 h-12 bg-[#2196f3] rounded-full border-4 border-border -top-6 -left-6 lg:z-auto -z-10 opacity-80"></div>
-              <div className="absolute w-8 h-8 bg-[#00bcd4] rounded-full border-4 border-border -top-4 -right-4 lg:z-auto -z-10 opacity-80"></div>
+              <div className="absolute w-8 h-8 bg-[#2196f3] rounded-full border-4 border-border -top-4 -right-4 lg:z-auto -z-10 opacity-80"></div>
               <div className="absolute w-10 h-10 bg-[#4caf50] rounded-full border-4 border-border -bottom-5 -left-5 lg:z-auto -z-10 opacity-80"></div>
               <div className="absolute w-6 h-6 bg-[#ff9800] rounded-full border-4 border-border -bottom-3 -right-3 lg:z-auto -z-10 opacity-80"></div>
             </div>

@@ -16,7 +16,7 @@ const ExperienceSection = () => {
         "Delivered 22% conversion rate (1.5X industry avg)",
         "Generated 12,000% ROI at 6 month point"
       ],
-      color: "bg-[#00bcd4]",
+      color: "bg-[#2196f3]",
     },
     {
       title: "Founder",
@@ -151,7 +151,7 @@ const ExperienceSection = () => {
               </div>
               <div className="flex-1">
                 <h3 className="text-2xl font-black text-foreground mb-2">Drake University</h3>
-                <p className="text-lg text-[#00bcd4] font-bold mb-2">BA in English | Minor in Philosophy & Film Studies</p>
+                <p className="text-lg text-[#2196f3] font-bold mb-2">BA in English | Minor in Philosophy & Film Studies</p>
                 <p className="text-muted-foreground mb-4">2006 - 2010 | Des Moines, IA</p>
                 <p className="text-muted-foreground leading-relaxed">
                   Academic focus on connections across different schools of philosophy and their representation in modern literary works. Senior thesis on the philosophy of Christianity, exploring how allegory and metaphor inform different understandings of text. Directed a short film as part of minor.
@@ -163,7 +163,7 @@ const ExperienceSection = () => {
 
         {/* CTA Section */}
         <div id="contact" className="text-center mt-20">
-          <div className="border-4 border-border rounded-2xl shadow-[8px_8px_0px_0px_rgba(255,255,255,0.3)] transition-all duration-200 hover:shadow-[12px_12px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-2px] hover:translate-y-[-2px] max-w-2xl mx-auto p-8 bg-gradient-to-r from-[#00bcd4] to-[#2196f3]">
+          <div className="border-4 border-border rounded-2xl shadow-[8px_8px_0px_0px_rgba(255,255,255,0.3)] transition-all duration-200 hover:shadow-[12px_12px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-2px] hover:translate-y-[-2px] max-w-2xl mx-auto p-8 bg-gradient-to-r from-[#2196f3] to-[#2196f3]">
             <h3 className="text-3xl font-black mb-4 text-white">Ready to Work Together?</h3>
             <p className="text-lg mb-6 text-white opacity-90">
               Let's leverage AI to help your team learn faster, work smarter, and become irreplaceable. I'm always excited to take on new challenges and build innovative solutions.
@@ -171,7 +171,7 @@ const ExperienceSection = () => {
             <div className="flex flex-wrap gap-4 justify-center">
               <a
                 href="mailto:tom@growthscience.ai"
-                className="bg-white text-[#00bcd4] px-8 py-4 rounded-2xl font-bold border-4 border-border shadow-[4px_4px_0px_0px_rgba(0,0,0,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,0.3)] hover:translate-x-[-1px] hover:translate-y-[-1px] transition-all"
+                className="bg-white text-[#2196f3] px-8 py-4 rounded-2xl font-bold border-4 border-border shadow-[4px_4px_0px_0px_rgba(0,0,0,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,0.3)] hover:translate-x-[-1px] hover:translate-y-[-1px] transition-all"
               >
                 Get In Touch
               </a>

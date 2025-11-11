@@ -176,7 +176,7 @@ const ProjectCard = React.forwardRef<
                 {onExternalClick && (
                   <button
                     onClick={onExternalClick}
-                    className="w-10 h-10 bg-[#00bcd4] border-2 border-black rounded-lg flex items-center justify-center hover:shadow-[4px_4px_0px_0px_#000000] transition-all"
+                    className="w-10 h-10 bg-[#2196f3] border-2 border-border rounded-lg flex items-center justify-center hover:shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] transition-all"
                   >
                     <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path
@@ -235,7 +235,7 @@ const FeatureCard = React.forwardRef<
       <div className="text-4xl mb-4">{icon}</div>
       <h3 className="text-lg font-bold mb-2 text-foreground">{title}</h3>
       <p className="text-muted-foreground text-sm">{description}</p>
-      <div className="w-12 h-1 bg-[#00bcd4] mx-auto mt-4"></div>
+      <div className="w-12 h-1 bg-[#2196f3] mx-auto mt-4"></div>
     </BrutalistCard>
   );
 });
@@ -313,7 +313,7 @@ const ExperienceCard = React.forwardRef<
       <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between mb-4">
         <div>
           <h3 className="text-2xl font-black mb-2 text-foreground">{title}</h3>
-          <h4 className="text-xl font-bold text-[#00bcd4] mb-2">{company}</h4>
+          <h4 className="text-xl font-bold text-[#2196f3] mb-2">{company}</h4>
         </div>
 
         <div className="flex flex-col lg:items-end gap-2">
@@ -352,7 +352,7 @@ const ExperienceCard = React.forwardRef<
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-3">
             {achievements.map((achievement, achIndex) => (
               <div key={achIndex} className="flex items-center gap-2">
-                <div className="w-2 h-2 bg-[#00bcd4] rounded-full"></div>
+                <div className="w-2 h-2 bg-[#2196f3] rounded-full"></div>
                 <span className="text-sm text-muted-foreground">{achievement}</span>
               </div>
             ))}

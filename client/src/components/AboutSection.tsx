@@ -77,11 +77,11 @@ const AboutSection = () => {
             {/* Mission Statement */}
             <div className="bg-card border-4 border-border rounded-2xl p-6 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)]">
               <div className="flex items-start gap-4">
-                <Brain className="w-8 h-8 text-[#00bcd4] flex-shrink-0 mt-1" />
+                <Brain className="w-8 h-8 text-[#2196f3] flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="text-xl font-bold text-foreground mb-2">My Mission</h3>
                   <p className="text-muted-foreground">
-                    To help companies learn how to leverage the power of AI as a tool that enables teams and employees to <span className="text-[#00bcd4] font-bold">learn faster</span>, <span className="text-[#2196f3] font-bold">work smarter</span>, and <span className="text-[#4caf50] font-bold">become irreplaceable</span>.
+                    To help companies learn how to leverage the power of AI as a tool that enables teams and employees to <span className="text-[#2196f3] font-bold">learn faster</span>, <span className="text-[#2196f3] font-bold">work smarter</span>, and <span className="text-[#4caf50] font-bold">become irreplaceable</span>.
                   </p>
                 </div>
               </div>
@@ -91,7 +91,7 @@ const AboutSection = () => {
             <div className="space-y-4">
               {highlights.map((highlight, index) => (
                 <div key={index} className="flex items-center gap-4">
-                  <div className="w-12 h-12 bg-[#00bcd4] border-4 border-border rounded-full flex items-center justify-center text-xl">
+                  <div className="w-12 h-12 bg-[#2196f3] border-4 border-border rounded-full flex items-center justify-center text-xl">
                     {highlight.icon}
                   </div>
                   <p className="text-muted-foreground font-medium">{highlight.text}</p>
@@ -108,7 +108,7 @@ const AboutSection = () => {
 
             <div className="text-center">
               <h3 className="text-3xl font-black mb-2 text-foreground">AI-Powered Results</h3>
-              <div className="w-16 h-1 bg-[#00bcd4] mx-auto"></div>
+              <div className="w-16 h-1 bg-[#2196f3] mx-auto"></div>
             </div>
 
             {/* Stats Grid */}
