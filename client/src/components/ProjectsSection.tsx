@@ -85,7 +85,12 @@ const ProjectsSection = () => {
               bgColor={project.bgColor}
               textColor={project.textColor}
               projectId={project.id}
-              onExternalClick={() => window.open("https://tom-panos.com", "_blank")}
+              onExternalClick={() => window.open(
+                project.id === "01" 
+                  ? "https://ko-chatbot-casestudy.netlify.app/" 
+                  : "https://tom-panos.com", 
+                "_blank"
+              )}
               onGithubClick={() => window.open("https://www.linkedin.com/in/tpanos/", "_blank")}
             />
           ))}

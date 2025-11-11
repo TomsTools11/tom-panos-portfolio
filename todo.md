@@ -21,3 +21,4 @@
 - [x] Replace TP text with custom avatar image in hero section
 - [x] Update experience timeline dots to consistent blue color
 - [x] Update hero title text and button styling
+- [x] Update project card button to link to Kind Oasis case study
