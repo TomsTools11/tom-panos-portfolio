@@ -40,7 +40,7 @@ const HeroSection = () => {
               </h1>
 
               <h2 className="text-2xl lg:text-3xl font-bold text-[#2196f3]">
-                AI Researcher/Prompt Engineer
+                AI Consultant/Researcher
               </h2>
             </div>
 
