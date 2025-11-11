@@ -55,7 +55,7 @@ const SkillsSection = () => {
         icon: "📚",
         name: "RAG",
         level: "Advanced",
-        levelColor: "bg-[#00bcd4]",
+        levelColor: "bg-[#2196f3]",
         description: "Retrieval-augmented generation systems",
         stars: 4,
       },
@@ -63,7 +63,7 @@ const SkillsSection = () => {
         icon: "🔧",
         name: "MLOps",
         level: "Advanced",
-        levelColor: "bg-[#00bcd4]",
+        levelColor: "bg-[#2196f3]",
         description: "ML operations & deployment",
         stars: 4,
       },
@@ -71,7 +71,7 @@ const SkillsSection = () => {
         icon: "💬",
         name: "NLP",
         level: "Advanced",
-        levelColor: "bg-[#00bcd4]",
+        levelColor: "bg-[#2196f3]",
         description: "Natural language processing",
         stars: 4,
       },
@@ -89,7 +89,7 @@ const SkillsSection = () => {
         icon: "🔌",
         name: "Model Context Protocol",
         level: "Advanced",
-        levelColor: "bg-[#00bcd4]",
+        levelColor: "bg-[#2196f3]",
         description: "MCP implementation & integration",
         stars: 4,
       },
@@ -105,7 +105,7 @@ const SkillsSection = () => {
         icon: "🎨",
         name: "Web Design",
         level: "Advanced",
-        levelColor: "bg-[#00bcd4]",
+        levelColor: "bg-[#2196f3]",
         description: "Modern, responsive interfaces",
         stars: 4,
       },
@@ -113,7 +113,7 @@ const SkillsSection = () => {
         icon: "📊",
         name: "Data Analysis",
         level: "Advanced",
-        levelColor: "bg-[#00bcd4]",
+        levelColor: "bg-[#2196f3]",
         description: "Insights & reporting",
         stars: 4,
       },
@@ -163,7 +163,7 @@ const SkillsSection = () => {
         icon: "🤝",
         name: "Management Consulting",
         level: "Advanced",
-        levelColor: "bg-[#00bcd4]",
+        levelColor: "bg-[#2196f3]",
         description: "Strategic advisory & implementation",
         stars: 4,
       },
@@ -171,7 +171,7 @@ const SkillsSection = () => {
         icon: "✨",
         name: "Professional Writing",
         level: "Advanced",
-        levelColor: "bg-[#00bcd4]",
+        levelColor: "bg-[#2196f3]",
         description: "Technical & business content",
         stars: 4,
       },
@@ -179,7 +179,7 @@ const SkillsSection = () => {
         icon: "🚀",
         name: "Startup Fundraising",
         level: "Advanced",
-        levelColor: "bg-[#00bcd4]",
+        levelColor: "bg-[#2196f3]",
         description: "Pitch development & VC relations",
         stars: 4,
       },
@@ -250,7 +250,7 @@ const SkillsSection = () => {
                   onClick={() => setActiveTab(tab.id)}
                   className={`px-3 sm:px-6 py-2 sm:py-3 rounded-xl font-bold transition-all duration-200 flex-shrink-0 min-w-[80px] sm:min-w-auto text-sm sm:text-base min-h-[44px] flex items-center justify-center ${
                     activeTab === tab.id
-                      ? "bg-[#00bcd4] text-background border-4 border-border shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)]"
+                      ? "bg-[#2196f3] text-white border-4 border-border shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)]"
                       : "bg-card text-muted-foreground border-4 border-transparent hover:border-muted"
                   }`}
                 >

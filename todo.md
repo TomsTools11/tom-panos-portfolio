@@ -15,3 +15,4 @@
 
 - [x] Fix light green background colors for better readability in dark mode
 - [x] Remove decorative bubble graphic from About section
+- [x] Change turquoise backgrounds to consistent blue color
