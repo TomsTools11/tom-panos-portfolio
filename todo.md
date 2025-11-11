@@ -17,3 +17,5 @@
 - [x] Remove decorative bubble graphic from About section
 - [x] Change turquoise backgrounds to consistent blue color
 - [x] Replace remaining turquoise colors in HeroSection, AboutSection, and other components
+- [x] Update HeroSection button text and styling
+- [x] Replace TP text with custom avatar image in hero section

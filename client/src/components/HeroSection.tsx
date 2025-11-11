@@ -61,13 +61,13 @@ const HeroSection = () => {
                 onClick={() => scrollToSection("experience")}
                 className="bg-transparent text-[#2196f3] border-4 border-[#2196f3] rounded-2xl font-bold transition-all duration-200 shadow-[4px_4px_0px_0px_rgba(33,150,243,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(33,150,243,0.3)] hover:translate-x-[-1px] hover:translate-y-[-1px] px-8 py-4 text-lg w-full sm:w-auto"
               >
-                View Experience
+                My Experience
               </button>
               <a
                 href="https://tom-panos.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-[#ff9800] text-background border-4 border-border rounded-2xl font-bold transition-all duration-200 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-1px] hover:translate-y-[-1px] px-8 py-4 text-lg w-full sm:w-auto text-center"
+                className="bg-[#207dc8] text-white border-4 border-border rounded-2xl font-bold transition-all duration-200 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] hover:shadow-[6px_6px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-1px] hover:translate-y-[-1px] px-8 py-4 text-lg w-full sm:w-auto text-center"
               >
                 Main Website
               </a>
@@ -102,8 +102,8 @@ const HeroSection = () => {
           <div className="flex justify-center lg:justify-end">
             <div className="relative">
               {/* Decorative frame */}
-              <div className="bg-card border-4 border-border rounded-2xl shadow-[8px_8px_0px_0px_rgba(255,255,255,0.3)] transition-all duration-200 hover:shadow-[12px_12px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-2px] hover:translate-y-[-2px] w-80 h-80 flex items-center justify-center">
-                <span className="text-9xl font-black gradient-text">TP</span>
+              <div className="bg-card border-4 border-border rounded-2xl shadow-[8px_8px_0px_0px_rgba(255,255,255,0.3)] transition-all duration-200 hover:shadow-[12px_12px_0px_0px_rgba(255,255,255,0.3)] hover:translate-x-[-2px] hover:translate-y-[-2px] w-80 h-80 flex items-center justify-center overflow-hidden">
+                <img src="/avatar.png" alt="Tom Panos Avatar" className="w-full h-full object-cover" />
               </div>
 
               {/* Decorative circles around the frame */}
