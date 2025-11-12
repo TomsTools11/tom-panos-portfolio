@@ -53,7 +53,7 @@ const ProjectsSection = () => {
   return (
     <section id="projects" className="py-20 bg-background relative overflow-hidden">
       {/* Decorative elements */}
-      <div className="absolute w-32 h-32 bg-[#e91e63] rounded-full border-4 border-border top-20 right-10 lg:z-auto -z-10 opacity-60"></div>
+      <div className="absolute w-32 h-32 bg-[#2196f3] rounded-full border-4 border-border top-20 right-10 lg:z-auto -z-10 opacity-60"></div>
       <div className="absolute w-20 h-20 bg-[#2196f3] rounded-full border-4 border-border bottom-20 left-10 lg:z-auto -z-10 opacity-60"></div>
 
       <div className="container mx-auto px-6">
