@@ -87,17 +87,6 @@ const AboutSection = () => {
               </div>
             </div>
 
-            {/* Highlights */}
-            <div className="space-y-4">
-              {highlights.map((highlight, index) => (
-                <div key={index} className="flex items-center gap-4">
-                  <div className="w-12 h-12 bg-[#2196f3] border-4 border-border rounded-full flex items-center justify-center text-xl">
-                    {highlight.icon}
-                  </div>
-                  <p className="text-muted-foreground font-medium">{highlight.text}</p>
-                </div>
-              ))}
-            </div>
           </div>
 
           {/* Right side - Stats and emoji */}
@@ -115,6 +104,18 @@ const AboutSection = () => {
             <div className="grid grid-cols-2 gap-6">
               {stats.map((stat, index) => (
                 <StatCard key={index} icon={stat.icon} number={stat.number} label={stat.label} />
+              ))}
+            </div>
+
+            {/* Highlights */}
+            <div className="space-y-4">
+              {highlights.map((highlight, index) => (
+                <div key={index} className="flex items-center gap-4">
+                  <div className="w-12 h-12 bg-[#2196f3] border-4 border-border rounded-full flex items-center justify-center text-xl">
+                    {highlight.icon}
+                  </div>
+                  <p className="text-muted-foreground font-medium">{highlight.text}</p>
+                </div>
               ))}
             </div>
           </div>
