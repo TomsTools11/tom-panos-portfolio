@@ -27,3 +27,5 @@
 - [x] Update remaining decorative circles in SkillsSection and ProjectsSection to blue
 - [x] Remove emoji graphic from AboutSection
 - [x] Remove all GitHub buttons from project cards
+- [x] Remove element from HeroSection
+- [x] Update skill level badge colors to light blue with dark text

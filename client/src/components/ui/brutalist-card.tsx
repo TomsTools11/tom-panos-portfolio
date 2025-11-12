@@ -71,7 +71,7 @@ const SkillCard = React.forwardRef<
         <div className="text-3xl">{icon}</div>
         <div>
           <h3 className="text-xl font-bold">{name}</h3>
-          <span className={`inline-block px-3 py-1 rounded-full text-white text-sm font-bold ${levelColor}`}>
+          <span className={`inline-block px-3 py-1 rounded-full text-sm font-bold ${levelColor === 'bg-[#a8c6fe]' ? 'text-[#2a2a2a]' : 'text-white'} ${levelColor}`}>
             ⭐ {level}
           </span>
         </div>

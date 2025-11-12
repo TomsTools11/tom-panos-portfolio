@@ -36,7 +36,6 @@ const HeroSection = () => {
                 <span className="gradient-text">Tom</span>
                 <br />
                 <span className="gradient-text">Panos</span>
-                <span className="text-foreground">|</span>
               </h1>
 
               <h2 className="text-2xl lg:text-3xl font-bold text-[#2196f3]">
