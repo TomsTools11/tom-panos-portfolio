@@ -37,3 +37,4 @@
 - [x] Adjust navigation logo sizing for mobile to prevent covering graphics
 - [x] Remove logo from navigation header
 - [x] Remove external link button from project cards
+- [x] Add floating back to top button
