@@ -25,3 +25,5 @@
 - [x] Move mission statement list below stat boxes in AboutSection
 - [x] Update AboutSection heading to emphasize experience and results
 - [x] Update remaining decorative circles in SkillsSection and ProjectsSection to blue
+- [x] Remove emoji graphic from AboutSection
+- [x] Remove all GitHub buttons from project cards
