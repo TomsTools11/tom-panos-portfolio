@@ -224,8 +224,7 @@ const SkillsSection = () => {
           </div>
 
           <h2 className="text-5xl lg:text-7xl font-black mb-6">
-            <span className="text-foreground">SKILLS </span>
-            <span className="gradient-text">SHOWCASE</span>
+            <span className="gradient-text">Areas of Expertise</span>
           </h2>
 
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">

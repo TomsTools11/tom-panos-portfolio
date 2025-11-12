@@ -261,7 +261,7 @@ const StatCard = React.forwardRef<
       {...props}
     >
       <div className="flex justify-center mb-4">{icon}</div>
-      <div className="text-3xl font-black text-white mb-2">{number}</div>
+      <div className="text-2xl md:text-3xl font-black text-white mb-2">{number}</div>
       <div className="text-sm font-bold text-white">{label}</div>
     </BrutalistCard>
   );

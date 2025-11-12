@@ -38,3 +38,5 @@
 - [x] Remove logo from navigation header
 - [x] Remove external link button from project cards
 - [x] Add floating back to top button
+- [x] Reduce experience card text size for mobile screens
+- [x] Change Skills section heading from SHOWCASE to Areas of Expertise
