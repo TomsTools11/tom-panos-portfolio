@@ -92,7 +92,7 @@ const AboutSection = () => {
           {/* Right side - Stats and emoji */}
           <div className="space-y-8">
             <div className="text-center">
-              <h3 className="text-3xl font-black mb-2 text-foreground">Extensive Experience Measurable Results</h3>
+              <h3 className="text-3xl font-black mb-2 text-foreground">Extensive Experience & Measurable Results</h3>
               <div className="w-16 h-1 bg-[#2196f3] mx-auto"></div>
             </div>
 

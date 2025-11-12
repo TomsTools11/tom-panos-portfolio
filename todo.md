@@ -29,3 +29,4 @@
 - [x] Remove all GitHub buttons from project cards
 - [x] Remove element from HeroSection
 - [x] Update skill level badge colors to light blue with dark text
+- [x] Add ampersand to AboutSection heading for better readability
