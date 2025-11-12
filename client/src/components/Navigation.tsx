@@ -59,9 +59,9 @@ const Navigation = () => {
                 e.preventDefault();
                 window.scrollTo({ top: 0, behavior: "smooth" });
               }}
-              className="text-2xl font-black"
+              className="flex items-center"
             >
-              <span className="gradient-text">TP</span>
+              <img src="/logo.png" alt="Tom Panos Logo" className="h-12 w-12" />
             </a>
 
             {/* Desktop Navigation */}
