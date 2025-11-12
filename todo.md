@@ -23,3 +23,4 @@
 - [x] Update hero title text and button styling
 - [x] Update project card button to link to Kind Oasis case study
 - [x] Move mission statement list below stat boxes in AboutSection
+- [x] Update AboutSection heading to emphasize experience and results
