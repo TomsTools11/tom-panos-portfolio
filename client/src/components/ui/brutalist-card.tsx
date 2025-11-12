@@ -170,26 +170,8 @@ const ProjectCard = React.forwardRef<
 
           {/* Project Details */}
           <div className="p-8 flex flex-col justify-center">
-            <div className="flex items-center gap-4 mb-4">
+            <div className="mb-4">
               <h3 className="text-3xl font-black">{title}</h3>
-              <div className="flex gap-2">
-                {onExternalClick && (
-                  <button
-                    onClick={onExternalClick}
-                    className="w-10 h-10 bg-[#2196f3] border-2 border-border rounded-lg flex items-center justify-center hover:shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)] transition-all"
-                  >
-                    <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={2}
-                        d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
-                      />
-                    </svg>
-                  </button>
-                )}
-
-              </div>
             </div>
 
             <p className="text-card-foreground mb-6 leading-relaxed">{description}</p>
