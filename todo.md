@@ -34,3 +34,4 @@
 - [x] Implement smooth scroll behavior with proper offset
 - [x] Add SEO meta tags and Open Graph tags
 - [x] Replace TP text logo with tools icon image in navigation
+- [x] Adjust navigation logo sizing for mobile to prevent covering graphics

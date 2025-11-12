@@ -61,7 +61,7 @@ const Navigation = () => {
               }}
               className="flex items-center"
             >
-              <img src="/logo.png" alt="Tom Panos Logo" className="h-12 w-12" />
+              <img src="/logo.png" alt="Tom Panos Logo" className="h-10 w-10 md:h-12 md:w-12" />
             </a>
 
             {/* Desktop Navigation */}
