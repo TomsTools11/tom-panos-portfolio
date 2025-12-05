@@ -71,7 +71,7 @@ const SkillCard = React.forwardRef<
         <div className="text-3xl">{icon}</div>
         <div>
           <h3 className="text-xl font-bold">{name}</h3>
-          <span className={`inline-block px-3 py-1 rounded-full text-sm font-bold ${levelColor === 'bg-[#a8c6fe]' ? 'text-[#2a2a2a]' : 'text-white'} ${levelColor}`}>
+          <span className={`inline-block px-3 py-1 rounded-full text-sm font-bold ${levelColor === 'bg-[#c2e3fe]' ? 'text-[#2a2a2a]' : 'text-white'} ${levelColor}`}>
             ⭐ {level}
           </span>
         </div>
@@ -180,7 +180,7 @@ const ProjectCard = React.forwardRef<
               {technologies.map((tech, techIndex) => (
                 <span
                   key={techIndex}
-                  className="px-3 py-1 bg-[#1565c0] border-2 border-border rounded-full text-sm font-bold text-white"
+                  className="px-3 py-1 bg-[#014379] border-2 border-border rounded-full text-sm font-bold text-white"
                 >
                   {tech}
                 </span>
@@ -208,7 +208,7 @@ const FeatureCard = React.forwardRef<
       <div className="text-4xl mb-4">{icon}</div>
       <h3 className="text-lg font-bold mb-2 text-foreground">{title}</h3>
       <p className="text-muted-foreground text-sm">{description}</p>
-      <div className="w-12 h-1 bg-[#2196f3] mx-auto mt-4"></div>
+      <div className="w-12 h-1 bg-[#0d91fd] mx-auto mt-4"></div>
     </BrutalistCard>
   );
 });
@@ -231,7 +231,7 @@ const SimpleProjectCard = React.forwardRef<
         {technologies.map((tech, techIndex) => (
           <span
             key={techIndex}
-            className="px-3 py-1 bg-[#e3f2fd] border-2 border-[#2196f3] rounded-full text-sm font-bold text-[#2196f3]"
+            className="px-3 py-1 bg-[#c2e3fe] border-2 border-[#0d91fd] rounded-full text-sm font-bold text-[#0d91fd]"
           >
             {tech}
           </span>
@@ -251,7 +251,7 @@ const StatCard = React.forwardRef<
     label: string;
     bgColor?: string;
   }
->(({ icon, number, label, bgColor = "bg-[#1565c0]", className, ...props }, ref) => {
+>(({ icon, number, label, bgColor = "bg-[#014379]", className, ...props }, ref) => {
   return (
     <BrutalistCard
       ref={ref}
@@ -286,7 +286,7 @@ const ExperienceCard = React.forwardRef<
       <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between mb-4">
         <div>
           <h3 className="text-2xl font-black mb-2 text-foreground">{title}</h3>
-          <h4 className="text-xl font-bold text-[#2196f3] mb-2">{company}</h4>
+          <h4 className="text-xl font-bold text-[#0d91fd] mb-2">{company}</h4>
         </div>
 
         <div className="flex flex-col lg:items-end gap-2">
@@ -325,7 +325,7 @@ const ExperienceCard = React.forwardRef<
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-3">
             {achievements.map((achievement, achIndex) => (
               <div key={achIndex} className="flex items-center gap-2">
-                <div className="w-2 h-2 bg-[#2196f3] rounded-full"></div>
+                <div className="w-2 h-2 bg-[#0d91fd] rounded-full"></div>
                 <span className="text-sm text-muted-foreground">{achievement}</span>
               </div>
             ))}
@@ -339,7 +339,7 @@ const ExperienceCard = React.forwardRef<
           {technologies.map((tech, techIndex) => (
             <span
               key={techIndex}
-              className="px-3 py-1 bg-[#e3f2fd] border-2 border-[#2196f3] rounded-full text-sm font-bold text-[#2196f3]"
+              className="px-3 py-1 bg-[#c2e3fe] border-2 border-[#0d91fd] rounded-full text-sm font-bold text-[#0d91fd]"
             >
               {tech}
             </span>
@@ -360,7 +360,7 @@ const EmojiCard = React.forwardRef<
     size?: string;
     emojiSize?: string;
   }
->(({ emoji, bgColor = "bg-[#2196f3]", size = "w-32 h-32", emojiSize = "text-6xl", className, ...props }, ref) => {
+>(({ emoji, bgColor = "bg-[#0d91fd]", size = "w-32 h-32", emojiSize = "text-6xl", className, ...props }, ref) => {
   return (
     <BrutalistCard
       ref={ref}

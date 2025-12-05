@@ -5,12 +5,12 @@ const AboutSection = () => {
   const stats = [
     {
       icon: <Target className="w-8 h-8 text-white" />,
-      number: "15+",
+      number: "14+",
       label: "Years Experience",
     },
     {
       icon: <Zap className="w-8 h-8 text-white" />,
-      number: "4+",
+      number: "3",
       label: "Years in AI",
     },
     {
@@ -28,11 +28,11 @@ const AboutSection = () => {
   const highlights = [
     {
       icon: "🧠",
-      text: "Specialized in AI research, prompt engineering, and generative AI implementation",
+      text: "Specialized in prompt engineering, generative AI implementation, and business strategy",
     },
     {
       icon: "⚡",
-      text: "Expert in marketing automation, CRM systems, and AI-driven business solutions",
+      text: "Expert in marketing automation, CRM systems, and AI-driven growth solutions",
     },
     {
       icon: "🚀",
@@ -40,7 +40,7 @@ const AboutSection = () => {
     },
     {
       icon: "🌟",
-      text: "Studied AI research from experts like Nick Bostrom, Roman Yampolskiy, and Steven Pinker",
+      text: "14+ years of sales, marketing, and consulting experience across multiple industries",
     },
   ];
 
@@ -62,26 +62,26 @@ const AboutSection = () => {
 
             <div className="space-y-4">
               <p className="text-lg text-muted-foreground leading-relaxed">
-                I began my career 15+ years ago in boiler room sales, where I developed a fascination with human behavior and decision-making psychology. I founded a consulting firm helping founders and entrepreneurs raise funding through more authentic sales approaches.
-              </p>
-              
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                Since GPT 3.5's release in November 2022, I've dedicated 3-4 years to AI work as a prompt engineer, writing system prompts for AI startups, implementing revenue-driving chatbots for ecommerce businesses, and studying AI research from leading experts.
+                I began my career 14+ years ago in boiler room sales, where I developed a fascination with human behavior and decision-making psychology. I founded a consulting firm helping founders and entrepreneurs raise funding through more authentic sales approaches. My background also includes graduating from both Second City and iO improv schools and performing improv/standup around Chicago. The skills I developed there have proven invaluable to my professional career, especially in communication, presentations, and collaboration.
               </p>
 
               <p className="text-lg text-muted-foreground leading-relaxed">
-                I'm now pursuing a career in AI research and policy, where my combined expertise in human behavior, language, and technology positions me to contribute unique perspectives to the field.
+                Since GPT-3.5's release in November 2022, I've spent 3 years specializing in AI consulting as a prompt engineer, writing system prompts for AI startups, implementing revenue-driving chatbots for ecommerce businesses, and helping companies integrate AI into their growth strategies.
+              </p>
+
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                I leverage my combined expertise in human behavior, language, and technology to help businesses navigate AI adoption strategically—focusing on practical implementation that drives measurable results and sustainable growth.
               </p>
             </div>
 
             {/* Mission Statement */}
             <div className="bg-card border-4 border-border rounded-2xl p-6 shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)]">
               <div className="flex items-start gap-4">
-                <Brain className="w-8 h-8 text-[#2196f3] flex-shrink-0 mt-1" />
+                <Brain className="w-8 h-8 text-[#0d91fd] flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="text-xl font-bold text-foreground mb-2">My Mission</h3>
                   <p className="text-muted-foreground">
-                    To help companies learn how to leverage the power of AI as a tool that enables teams and employees to <span className="text-[#2196f3] font-bold">learn faster</span>, <span className="text-[#2196f3] font-bold">work smarter</span>, and <span className="text-[#4caf50] font-bold">become irreplaceable</span>.
+                    To help companies learn how to leverage the power of AI as a tool that enables teams and employees to <span className="text-[#0d91fd] font-bold">learn faster</span>, <span className="text-[#0d91fd] font-bold">work smarter</span>, and <span className="text-[#4caf50] font-bold">become irreplaceable</span>.
                   </p>
                 </div>
               </div>
@@ -93,7 +93,7 @@ const AboutSection = () => {
           <div className="space-y-8">
             <div className="text-center">
               <h3 className="text-3xl font-black mb-2 text-foreground">Extensive Experience & Measurable Results</h3>
-              <div className="w-16 h-1 bg-[#2196f3] mx-auto"></div>
+              <div className="w-16 h-1 bg-[#0d91fd] mx-auto"></div>
             </div>
 
             {/* Stats Grid */}
@@ -107,7 +107,7 @@ const AboutSection = () => {
             <div className="space-y-4">
               {highlights.map((highlight, index) => (
                 <div key={index} className="flex items-center gap-4">
-                  <div className="w-12 h-12 bg-[#2196f3] border-4 border-border rounded-full flex items-center justify-center text-xl">
+                  <div className="w-12 h-12 bg-[#0d91fd] border-4 border-border rounded-full flex items-center justify-center text-xl">
                     {highlight.icon}
                   </div>
                   <p className="text-muted-foreground font-medium">{highlight.text}</p>

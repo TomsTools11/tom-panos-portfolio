@@ -7,7 +7,7 @@ const ProjectsSection = () => {
       id: "01",
       title: "Kind Oasis AI Chatbot",
       description:
-        "Revolutionary AI chatbot for ecommerce wellness products achieving 28.6% add-to-cart rate (4.3X industry average) and 22% conversion rate (1.5X industry average), generating over 12,000% ROI at the 6-month mark.",
+        "Revolutionary AI chatbot for ecommerce wellness products achieving 28.6% add-to-cart rate (4.3X industry average) and 22% conversion rate (1.5X industry average). Delivered 10,078% ROI within 60 days and sustained 83% month-over-month sales growth, reaching 12,000% ROI at the 6-month mark.",
       technologies: ["Generative AI", "NLP", "E-commerce Integration", "Custom Prompts", "Analytics"],
       bgColor: "bg-gradient-to-br from-purple-600 to-blue-600",
       textColor: "text-white",
@@ -53,8 +53,8 @@ const ProjectsSection = () => {
   return (
     <section id="projects" className="py-20 bg-background relative overflow-hidden">
       {/* Decorative elements */}
-      <div className="absolute w-32 h-32 bg-[#2196f3] rounded-full border-4 border-border top-20 right-10 lg:z-auto -z-10 opacity-60"></div>
-      <div className="absolute w-20 h-20 bg-[#2196f3] rounded-full border-4 border-border bottom-20 left-10 lg:z-auto -z-10 opacity-60"></div>
+      <div className="absolute w-32 h-32 bg-[#0d91fd] rounded-full border-4 border-border top-20 right-10 lg:z-auto -z-10 opacity-60"></div>
+      <div className="absolute w-20 h-20 bg-[#0d91fd] rounded-full border-4 border-border bottom-20 left-10 lg:z-auto -z-10 opacity-60"></div>
 
       <div className="container mx-auto px-6">
         {/* Section Header */}

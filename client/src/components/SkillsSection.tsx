@@ -39,7 +39,7 @@ const SkillsSection = () => {
         icon: "🤖",
         name: "Generative AI",
         level: "Expert",
-        levelColor: "bg-[#a8c6fe]",
+        levelColor: "bg-[#c2e3fe]",
         description: "GPT-4, Claude, and LLM implementation",
         stars: 5,
       },
@@ -47,7 +47,7 @@ const SkillsSection = () => {
         icon: "✍️",
         name: "Prompt Engineering",
         level: "Expert",
-        levelColor: "bg-[#a8c6fe]",
+        levelColor: "bg-[#c2e3fe]",
         description: "System prompts & advanced techniques",
         stars: 5,
       },
@@ -55,7 +55,7 @@ const SkillsSection = () => {
         icon: "📚",
         name: "RAG",
         level: "Advanced",
-        levelColor: "bg-[#2196f3]",
+        levelColor: "bg-[#0d91fd]",
         description: "Retrieval-augmented generation systems",
         stars: 4,
       },
@@ -63,7 +63,7 @@ const SkillsSection = () => {
         icon: "🔧",
         name: "MLOps",
         level: "Advanced",
-        levelColor: "bg-[#2196f3]",
+        levelColor: "bg-[#0d91fd]",
         description: "ML operations & deployment",
         stars: 4,
       },
@@ -71,7 +71,7 @@ const SkillsSection = () => {
         icon: "💬",
         name: "NLP",
         level: "Advanced",
-        levelColor: "bg-[#2196f3]",
+        levelColor: "bg-[#0d91fd]",
         description: "Natural language processing",
         stars: 4,
       },
@@ -79,7 +79,7 @@ const SkillsSection = () => {
         icon: "🔗",
         name: "Software Integration",
         level: "Expert",
-        levelColor: "bg-[#a8c6fe]",
+        levelColor: "bg-[#c2e3fe]",
         description: "AI chatbots & automation systems",
         stars: 5,
       },
@@ -89,7 +89,7 @@ const SkillsSection = () => {
         icon: "🔌",
         name: "Model Context Protocol",
         level: "Advanced",
-        levelColor: "bg-[#2196f3]",
+        levelColor: "bg-[#0d91fd]",
         description: "MCP implementation & integration",
         stars: 4,
       },
@@ -97,7 +97,7 @@ const SkillsSection = () => {
         icon: "🌐",
         name: "API Integration",
         level: "Expert",
-        levelColor: "bg-[#a8c6fe]",
+        levelColor: "bg-[#c2e3fe]",
         description: "RESTful & GraphQL APIs",
         stars: 5,
       },
@@ -105,7 +105,7 @@ const SkillsSection = () => {
         icon: "🎨",
         name: "Web Design",
         level: "Advanced",
-        levelColor: "bg-[#2196f3]",
+        levelColor: "bg-[#0d91fd]",
         description: "Modern, responsive interfaces",
         stars: 4,
       },
@@ -113,7 +113,7 @@ const SkillsSection = () => {
         icon: "📊",
         name: "Data Analysis",
         level: "Advanced",
-        levelColor: "bg-[#2196f3]",
+        levelColor: "bg-[#0d91fd]",
         description: "Insights & reporting",
         stars: 4,
       },
@@ -121,7 +121,7 @@ const SkillsSection = () => {
         icon: "⚙️",
         name: "No-Code Platforms",
         level: "Expert",
-        levelColor: "bg-[#a8c6fe]",
+        levelColor: "bg-[#c2e3fe]",
         description: "Zapier, Make, and automation tools",
         stars: 5,
       },
@@ -129,7 +129,7 @@ const SkillsSection = () => {
         icon: "🔄",
         name: "Agile/Waterfall",
         level: "Proficient",
-        levelColor: "bg-[#2196f3]",
+        levelColor: "bg-[#0d91fd]",
         description: "Project management methodologies",
         stars: 3,
       },
@@ -139,7 +139,7 @@ const SkillsSection = () => {
         icon: "🔍",
         name: "Market Research",
         level: "Expert",
-        levelColor: "bg-[#a8c6fe]",
+        levelColor: "bg-[#c2e3fe]",
         description: "Deep analysis & insights",
         stars: 5,
       },
@@ -147,7 +147,7 @@ const SkillsSection = () => {
         icon: "💼",
         name: "B2B Sales & Marketing",
         level: "Expert",
-        levelColor: "bg-[#a8c6fe]",
+        levelColor: "bg-[#c2e3fe]",
         description: "15+ years of experience",
         stars: 5,
       },
@@ -155,7 +155,7 @@ const SkillsSection = () => {
         icon: "📈",
         name: "Growth Strategy",
         level: "Expert",
-        levelColor: "bg-[#a8c6fe]",
+        levelColor: "bg-[#c2e3fe]",
         description: "Scaling & optimization",
         stars: 5,
       },
@@ -163,7 +163,7 @@ const SkillsSection = () => {
         icon: "🤝",
         name: "Management Consulting",
         level: "Advanced",
-        levelColor: "bg-[#2196f3]",
+        levelColor: "bg-[#0d91fd]",
         description: "Strategic advisory & implementation",
         stars: 4,
       },
@@ -171,7 +171,7 @@ const SkillsSection = () => {
         icon: "✨",
         name: "Professional Writing",
         level: "Advanced",
-        levelColor: "bg-[#2196f3]",
+        levelColor: "bg-[#0d91fd]",
         description: "Technical & business content",
         stars: 4,
       },
@@ -179,7 +179,7 @@ const SkillsSection = () => {
         icon: "🚀",
         name: "Startup Fundraising",
         level: "Advanced",
-        levelColor: "bg-[#2196f3]",
+        levelColor: "bg-[#0d91fd]",
         description: "Pitch development & VC relations",
         stars: 4,
       },
@@ -188,13 +188,13 @@ const SkillsSection = () => {
 
   const features = [
     {
-      icon: "🧠",
-      title: "AI Research & Policy",
-      description: "Pursuing career in AI research with unique perspectives",
+      icon: "🚀",
+      title: "Growth Strategy",
+      description: "Scaling businesses through strategic AI implementation",
     },
     {
       icon: "⏰",
-      title: "15+ Years Experience",
+      title: "14+ Years Experience",
       description: "Business development, marketing, and strategy",
     },
     {
@@ -212,7 +212,7 @@ const SkillsSection = () => {
   return (
     <section id="skills" className="py-20 bg-background relative overflow-hidden">
       {/* Decorative elements */}
-      <div className="absolute w-20 h-20 bg-[#2196f3] rounded-full border-4 border-border top-10 left-20 lg:z-auto -z-10 opacity-60"></div>
+      <div className="absolute w-20 h-20 bg-[#0d91fd] rounded-full border-4 border-border top-10 left-20 lg:z-auto -z-10 opacity-60"></div>
       <div className="absolute w-16 h-16 bg-[#9c27b0] rounded-full border-4 border-border bottom-10 right-10 lg:z-auto -z-10 opacity-60"></div>
 
       <div className="container mx-auto px-6">
@@ -228,7 +228,7 @@ const SkillsSection = () => {
           </h2>
 
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Leveraging AI and human behavior to drive business transformation
+            14+ years of business development, sales, and marketing experience combined with 3 years of AI specialization—helping companies leverage technology to accelerate growth and drive measurable results.
           </p>
         </div>
 
@@ -249,7 +249,7 @@ const SkillsSection = () => {
                   onClick={() => setActiveTab(tab.id)}
                   className={`px-3 sm:px-6 py-2 sm:py-3 rounded-xl font-bold transition-all duration-200 flex-shrink-0 min-w-[80px] sm:min-w-auto text-sm sm:text-base min-h-[44px] flex items-center justify-center ${
                     activeTab === tab.id
-                      ? "bg-[#2196f3] text-white border-4 border-border shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)]"
+                      ? "bg-[#0d91fd] text-white border-4 border-border shadow-[4px_4px_0px_0px_rgba(255,255,255,0.3)]"
                       : "bg-card text-muted-foreground border-4 border-transparent hover:border-muted"
                   }`}
                 >
